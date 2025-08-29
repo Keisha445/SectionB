@@ -1,0 +1,108 @@
+/* General Styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  color: #333;
+}
+
+/* Container */
+.app-container {
+  background: #fff;
+  margin-top: 40px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.15);
+  width: 500px;
+  max-width: 90%;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Title */
+.app-container h1 {
+  text-align: center;
+  color: #4a69bd;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+form input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+form input:focus {
+  border-color: #4a69bd;
+  box-shadow: 0 0 6px rgba(74, 105, 189, 0.4);
+}
+
+form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #4a69bd;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+  background: #1e3799;
+  transform: scale(1.05);
+}
+
+/* Student List */
+h2 {
+  margin-bottom: 12px;
+  color: #1e3799;
+  font-size: 1.4rem;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #f1f2f6;
+  margin-bottom: 10px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+li:hover {
+  transform: translateX(5px);
+  background: #dcdde1;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
